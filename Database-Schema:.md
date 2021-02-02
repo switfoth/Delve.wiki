@@ -1,0 +1,1 @@
+![The initial idea for the schema, subject to change.](https://i.imgur.com/6Z6vhA5.png)
