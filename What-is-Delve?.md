@@ -1,3 +1,1 @@
-Welcome to the Delve wiki!
-
 Delve is a dungeons and dragons loot tracking app that lets you have parties, members inside the parties, and total up the worth of your party through both liquid assets and material wealth. People will be able to add items, assign descriptions to items as well as how much the item is worth, and finally whether the item belongs to a specific party member or is just part of the 'party loot'.
