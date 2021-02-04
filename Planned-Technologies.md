@@ -8,3 +8,4 @@ The planned technologies to be used in this application are the following:
 * A Javascript Frontend utilizing:
     1. React
     2. Redux
+    3. React-Spring
